@@ -1,0 +1,19 @@
+ABRE POWERSHELL DENTRO DE ESTA CARPETA Y EJECUTA:
+
+git init
+git add .
+git commit -m "feat: Clue Notes V14 inteligente y responsive"
+git branch -M main
+git remote add origin https://github.com/falck5561-ux/Clue-Notes-v12.git
+git push -u origin main
+
+SI ORIGIN YA EXISTE:
+
+git remote set-url origin https://github.com/falck5561-ux/Clue-Notes-v12.git
+git push -u origin main
+
+PARA CAMBIOS FUTUROS:
+
+git add .
+git commit -m "feat: mejoras de Clue Notes V14"
+git push

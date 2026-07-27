@@ -1,0 +1,14 @@
+CLUE NOTES V14 - VALIDACION
+
+- Nombres solicitados: verificados.
+- Cartas propias: asignadas a "Yo" y descartadas automaticamente.
+- Propiedad duplicada: saneada durante la migracion.
+- Deduccion por respuesta, negacion, capacidad de mano y categoria resuelta.
+- Recomendacion por valor informativo y probabilidad.
+- Medidor de calidad de sugerencias.
+- Busqueda y filtros de cartas.
+- Scroll vertical habilitado en PC, tablet y celular.
+- Modales con scroll interno y areas seguras moviles.
+- Responsive desde 320 px y orientacion horizontal.
+- Guardado local, importacion, exportacion y PWA.
+- Pruebas de motor e interfaz superadas.

@@ -1,0 +1,17 @@
+{
+  "name": "Clue Notes V14",
+  "short_name": "Clue Notes",
+  "description": "Libreta inteligente para Clue con descarte automático de cartas propias",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10131f",
+  "theme_color": "#10131f",
+  "icons": [
+    {
+      "src": "./public/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

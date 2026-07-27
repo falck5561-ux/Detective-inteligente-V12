@@ -1,0 +1,16 @@
+{
+  "name": "clue-notes-v14",
+  "version": "14.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "preview": "node server.mjs",
+    "check": "node --check server.mjs && node --check src/data.js && node --check src/storage.js && node --check src/engine.js && node --check src/app.js && node --check sw.js && npm test",
+    "test": "node tests/test-engine.mjs && node tests/test-app-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
